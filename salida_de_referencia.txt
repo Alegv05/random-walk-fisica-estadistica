@@ -1,0 +1,57 @@
+=== Figura 1: Trayectorias 1D y 2D ===
+  Guardada: IMAGENES/fig1_trayectorias_1d_2d.png
+
+=== Figura 2: Convergencia Gaussiana y Validación Estadística ===
+  N=  50: <x>=-0.000, <x^2>=49.91 (teo 50), kappa_e=-0.0097 (teo -0.0400), chi2=16.38 (gl=22, p=0.796)
+  N= 200: <x>=+0.015, <x^2>=200.33 (teo 200), kappa_e=+0.0046 (teo -0.0100), chi2=17.68 (gl=21, p=0.669)
+  N=1000: <x>=-0.027, <x^2>=998.04 (teo 1000), kappa_e=-0.0385 (teo -0.0020), chi2=17.29 (gl=15, p=0.302)
+  Guardada: IMAGENES/fig2_convergencia_gaussiana.png
+
+=== Figura 3: Regímenes de Difusión Anómala y Vuelos de Lévy ===
+  Browniana estándar: alpha_sim = 0.994 (teo = 1.000)
+  CTRW subdifusiva (alpha_t=0.6): alpha_sim = 0.625 (teo = 0.600)
+  Caminata de Lévy superdifusiva (alpha_x=1.4): alpha_sim = 1.570 (teo = 1.600)
+  Persistente (c=0.90): corto=1.878 (teo ~2), largo=1.022 (teo ~1)
+  --- Exponentes con incertidumbre (10 bloques; bootstrap como control) ---
+  Browniana estándar              : alpha = 0.994 ± 0.006 (bootstrap ± 0.006), teo = 1.00, desviación = -1.0 sigma
+  CTRW (alpha_t=0.6)              : alpha = 0.625 ± 0.011 (bootstrap ± 0.009), teo = 0.60, desviación = +2.3 sigma
+  Caminata de Lévy (alpha_x=1.4)  : alpha = 1.570 ± 0.008 (bootstrap ± 0.009), teo = 1.60, desviación = -3.8 sigma
+  Persistente, corto (t<=8)       : alpha = 1.878 ± 0.002 (bootstrap ± 0.003), teo = 2.00, desviación = -66.9 sigma
+  Persistente, largo (t>=150)     : alpha = 1.022 ± 0.011 (bootstrap ± 0.010), teo = 1.00, desviación = +2.1 sigma
+  Taylor-Fürth en las mismas ventanas: corto = 1.877, largo = 1.028
+  --- Pendiente según el inicio de la ventana de ajuste ---
+  CTRW       t>=10: 0.639, t>=30: 0.625, t>=100: 0.609, t>=300: 0.628
+  Lévy       t>=10: 1.553, t>=30: 1.570, t>=100: 1.587, t>=300: 1.595
+  Browniana  t>=10: 0.998, t>=30: 0.994, t>=100: 0.985, t>=300: 0.995
+  Rango browniano 2D: 53.7 a (esperado ~ sqrt(2N) a = 63.2 a)
+  Rango vuelo de Lévy: 248.0 a (escala típica ~ 0.45 N^(1/alpha_x) a = 71.4 a; una sola realización, elegida a mano)
+  Guardada: IMAGENES/fig3_regimenes_difusion_msd.png
+
+=== Figura 4: Física de Polímeros (Cadena Ideal vs. SAW) ===
+  2D N= 20: Ideal <R^2>=  20.1 | SAW <R^2>=   70.8 ±  1.2 | <Rg^2>/<R^2>=0.1418 | acc=0.52
+  2D N= 35: Ideal <R^2>=  34.7 | SAW <R^2>=  164.7 ±  1.5 | <Rg^2>/<R^2>=0.1407 | acc=0.48
+  2D N= 55: Ideal <R^2>=  54.6 | SAW <R^2>=  327.5 ±  6.3 | <Rg^2>/<R^2>=0.1386 | acc=0.44
+  2D N= 85: Ideal <R^2>=  84.8 | SAW <R^2>=  602.1 ± 14.5 | <Rg^2>/<R^2>=0.1416 | acc=0.40
+  2D N=130: Ideal <R^2>= 130.5 | SAW <R^2>= 1176.7 ± 36.4 | <Rg^2>/<R^2>=0.1388 | acc=0.38
+  2D N=180: Ideal <R^2>= 179.4 | SAW <R^2>= 1839.2 ± 49.0 | <Rg^2>/<R^2>=0.1420 | acc=0.35
+  2D N=250: Ideal <R^2>= 248.3 | SAW <R^2>= 3078.6 ± 64.0 | <Rg^2>/<R^2>=0.1404 | acc=0.33
+  => Ajuste 2D Ideal: nu = 0.4991 ± 0.0013 (teo = 0.5000)
+  => Ajuste 2D SAW:   nu = 0.7439 ± 0.0040 (Flory exacto = 0.7500)
+
+--- Mediciones 3D (para Tabla 4) ---
+  3D N= 15: SAW <R^2>=   27.1 | <Rg^2>/<R^2>=0.1630 | acc=0.72
+  3D N= 25: SAW <R^2>=   52.0 | <Rg^2>/<R^2>=0.1579 | acc=0.68
+  3D N= 40: SAW <R^2>=   89.7 | <Rg^2>/<R^2>=0.1563 | acc=0.66
+  3D N= 65: SAW <R^2>=  148.8 | <Rg^2>/<R^2>=0.1650 | acc=0.63
+  3D N=100: SAW <R^2>=  263.2 | <Rg^2>/<R^2>=0.1573 | acc=0.61
+  3D N=140: SAW <R^2>=  394.5 | <Rg^2>/<R^2>=0.1568 | acc=0.58
+  => Ajuste 3D SAW:   nu = 0.5927 ± 0.0087 (lit. = 0.5876, Flory = 0.6000)
+  => Cadena Ideal 3D (N=200): <R^2>=200.58 (teo 200), <Rg^2>/<R^2>=0.1669 (teo 0.1667)
+  Guardada: IMAGENES/fig4_polimeros_saw_flory.png
+
+=== Verificación empírica de Recurrencia de Pólya (N <= 2000) ===
+  d=1: Fracción que retorna al origen en N<=2000: 0.9809 ± 0.0010
+  d=2: Fracción que retorna al origen en N<=2000: 0.6980 ± 0.0032
+  d=3: Fracción que retorna al origen en N<=2000: 0.3341 ± 0.0033
+
+¡Todas las simulaciones y figuras se completaron con éxito!
